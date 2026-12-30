@@ -4,7 +4,9 @@
 
 Pre-authentication remote code execution chain for the PlayStation 5, combining **Blu-Point's** DHCPv6 network entry with **Wobkot's** deterministic AIO multi-wait kernel UAF. No browser, no USB, no user interaction — just plug in Ethernet and trigger "Test Internet Connection".
 
-https://github.com/user-attachments/assets/3fa6a87e-b61e-4d9c-bab6-b09c4fc2942c
+
+https://github.com/user-attachments/assets/b6678dad-4bef-4321-b160-ef3717a5ff3e
+
 
 **Patched in PS5 system software 14.42.** The OOB read and stack overflow are both fixed. This release is for educational and archival purposes — if your PS5 is on 14.42 or later, these vulnerabilities no longer exist.
 
