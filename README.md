@@ -22,7 +22,7 @@ Blu-Wob-Point replaces the entire race-based kernel exploit stage with **Wobkot'
 |---|---|---|
 | **UAF trigger** | Race between multi_wait and AIO completion | Deterministic 1μs timeout frees waiter while requests still reference it |
 | **Spray method** | Separate ROP chains per target, with network round-trips | Single combined ROP chain — wait + all 4 sprays + cancels, zero round-trips |
-| **Reliability on 6.02** | ~0% (race never opens) | ~100% (timeout is deterministic) |
+| **Reliability on 6.02** | ~0% (race never opens) | Reliable (timeout is deterministic, tested multiple runs) |
 | **Total exploit time** | N/A on 6.02 | **~0.8 seconds** from first Solicit to payload server |
 
 ---
@@ -95,12 +95,15 @@ With kernel R/W established:
 
 56 firmware versions with full kernel exploit offsets (2.00–13.60). All three userland vulnerabilities confirmed present in every libSceNet binary from **2.00 through 14.23**.
 
-| Range | Versions | Chain | Hardware-confirmed |
+> **Only FW 6.02 has been tested with the wobkot combined chain.** The offsets and kernel structures are shared across all 56 versions, so it *should* work — but we have not run it on anything else yet. If you test on another firmware, let us know.
+
+| Range | Versions | Chain | Tested (this repo) |
 |-------|----------|-------|--------------------|
-| **2.00–5.50** | 19 versions | **Full jailbreak** | 4.51, 5.02 |
-| **6.00–7.61** | 9 versions | **Full jailbreak** (wobkot UAF) | **6.02**, 7.20, 7.40, 7.61 |
-| **8.00–13.60** | 28 versions | **Full jailbreak** | 9.40, 11.40, 12.00, 12.70, 13.20, 13.40, 13.60 |
-| **14.00** | 1 version | **DHCPv6 RCE** (userland only) | Notification RCE tested on retail |
+| **2.00–5.50** | 19 versions | **Full jailbreak** (offsets present) | **Not tested** — original Blu-Point confirmed on 4.51, 5.02 |
+| **6.00–6.02** | 2 versions | **Full jailbreak** (wobkot UAF) | **6.02 confirmed** — 0.8s, fully reliable |
+| **6.20–7.61** | 7 versions | **Full jailbreak** (offsets present) | **Not tested** — original Blu-Point confirmed on 7.20, 7.40, 7.61 |
+| **8.00–13.60** | 28 versions | **Full jailbreak** (offsets present) | **Not tested** — original Blu-Point confirmed on 9.40, 11.40, 12.00, 12.70, 13.20, 13.40, 13.60 |
+| **14.00** | 1 version | **DHCPv6 RCE** (userland only, no kernel exploit) | Notification RCE tested on retail |
 | 14.10–14.23 | — | Vulns confirmed, offsets not derived | — |
 | **14.42+** | — | **Patched** | OOB read and stack overflow both fixed |
 
