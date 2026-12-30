@@ -217,7 +217,7 @@ This project combines work from multiple researchers:
 - **[Dr.Yenyen](https://github.com/DrYenyen)** — Domain knowledge and testing
 - **[Singh2996](https://github.com/Singh2996)** — 7.61 relapse fixes (firmware-aware buffers, proc_aio_info, post_esc patching)
 - **[15432](https://github.com/15432)** — 4.51 relapse fixes (RSI/RDX ordering, CONN_FD relocation, oid_c corrections)
-- **[souravsaini](https://github.com/SouravSaini78)** — Wobkot UAF integration into Blu-Point's ROP framework, combined single-chain spray, pre-flight stub stabilizer, FW 6.02 porting and testing
+- **[mastersword64](https://github.com/mastersword64)** — Wobkot UAF integration into Blu-Point's ROP framework, combined single-chain spray, pre-flight stub stabilizer, FW 6.02 porting and testing
 
 ## License
 
