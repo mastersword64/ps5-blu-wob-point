@@ -1017,7 +1017,7 @@ class RelapseStageMixin:
                        conn_fd_loc=self.CONN_FD_LOC)
         return r.build(auto_ending=False)
 
-    def stage_done(self, msg='RELAPSE DONE', halt=False):
+    def stage_done(self, msg='WOBKOT DONE', halt=False):
         """Send notification + TCP ack, close TCP, then park or exit.
         halt=False: exit thread cleanly (frees thread back to system).
         halt=True:  park thread forever (safer if exit crashes)."""
