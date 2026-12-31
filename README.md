@@ -106,7 +106,7 @@ With kernel R/W established:
 | **6.20–7.61** | 7 versions | **Full jailbreak** (offsets present) | **Not tested** — original Blu-Point confirmed on 7.20, 7.40, 7.61 |
 | **8.00–13.60** | 28 versions | **Full jailbreak** (offsets present) | **Not tested** — original Blu-Point confirmed on 9.40, 11.40, 12.00, 12.70, 13.20, 13.40, 13.60 |
 | **14.00** | 1 version | **DHCPv6 RCE** (userland only, no kernel exploit) | Wobkot Not Supported |
-| 14.10–14.23 | — | Vulns confirmed, offsets not derived | — |
+| 14.10–14.23 | — | Wokbot Not Supported | — |
 | **14.42+** | — | **Patched** | OOB read and stack overflow both fixed |
 
 ---
